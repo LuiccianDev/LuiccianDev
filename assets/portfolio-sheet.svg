@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="332" viewBox="0 0 840 332" fill="none">
+  <!-- Single Cohesive Luxury Editorial Print Sheet -->
+  <rect x="0" y="0" width="840" height="332" rx="10" fill="#F3EFE6"/>
+
+  <!-- Top Editorial Manifesto Row -->
+  <text x="40" y="46" fill="#B86B14" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="800" letter-spacing="2.4">PORTFOLIO · SYSTEMS &amp; AUTOMATION</text>
+  <text x="724" y="46" fill="#8A8377" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2">EDITION 99</text>
+
+  <text x="40" y="80" fill="#111111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="800" letter-spacing="0.4">Crafting native desktop architecture, engineering MCPs</text>
+  <text x="40" y="104" fill="#111111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="800" letter-spacing="0.4">and intelligent automation workflows.</text>
+
+  <!-- Main Horizontal Editorial Hairline -->
+  <line x1="40" y1="128" x2="800" y2="128" stroke="#D8D1C4" stroke-width="1"/>
+
+  <!-- Left Column: Selected Work (Typographic Index, Zero Card Clutter) -->
+  <text x="40" y="156" fill="#8A8377" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="800" letter-spacing="2.2">SELECTED WORK</text>
+
+  <!-- Item 01 -->
+  <text x="40" y="188" fill="#B86B14" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">01</text>
+  <text x="72" y="188" fill="#111111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="1.4">LUIXIANG</text>
+  <text x="72" y="206" fill="#524D45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500">Rust Win32 + Direct2D desktop shell &amp; Python/uv vision sidecar</text>
+
+  <!-- Item 02 -->
+  <text x="40" y="240" fill="#B86B14" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">02</text>
+  <text x="72" y="240" fill="#111111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="1.4">ENGINEERING MCP</text>
+  <text x="72" y="258" fill="#524D45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500">Protocol servers for AutoCAD, QGIS, Word &amp; Excel automation</text>
+
+  <!-- Item 03 -->
+  <text x="40" y="292" fill="#B86B14" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">03</text>
+  <text x="72" y="292" fill="#111111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="1.4">DESKPET</text>
+  <text x="72" y="310" fill="#524D45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500">Modular PySide6 &amp; QPainter interactive desktop engine</text>
+
+  <!-- Vertical Editorial Hairline -->
+  <line x1="538" y1="146" x2="538" y2="308" stroke="#D8D1C4" stroke-width="1"/>
+
+  <!-- Right Column: Core Stack & Signature -->
+  <text x="572" y="156" fill="#8A8377" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="800" letter-spacing="2.2">CORE STACK</text>
+
+  <text x="572" y="188" fill="#111111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2">RUST · WIN32 · DIRECT2D</text>
+  <text x="572" y="212" fill="#111111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2">PYTHON · PYSIDE6 · UV</text>
+  <text x="572" y="236" fill="#111111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2">C# .NET · TYPESCRIPT</text>
+  <text x="572" y="260" fill="#B86B14" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2">MCP · AI INTEGRATION</text>
+
+  <line x1="572" y1="280" x2="800" y2="280" stroke="#D8D1C4" stroke-width="1"/>
+  <text x="572" y="304" fill="#6E685E" font-family="'Segoe UI', 'Yu Gothic', 'Meiryo', sans-serif" font-size="11" font-weight="600" letter-spacing="1.8">ルイッチアン · DOCKER · GIT</text>
+</svg>
